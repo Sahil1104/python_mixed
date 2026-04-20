@@ -1,0 +1,41 @@
+Basic Level
+
+Create a Person class with name and age. Then create a Teacher class that inherits from Person and adds a subject attribute. Write methods to display all the details.
+
+Make an Animal class with species and sound. Create a Dog class that inherits from Animal and adds a breed attribute. Test it with an example.
+
+Define a Vehicle class with brand and model. Then create a Car class that inherits it and adds seats. Print all the attributes.
+
+🔹 Intermediate Level
+
+Create a BankAccount class with attributes account_number and balance. Create a SavingsAccount class that inherits from BankAccount and adds an interest_rate. Write methods to:
+
+deposit money
+
+withdraw money
+
+calculate yearly interest
+
+Define a Shape class with attributes color and border_width. Create two subclasses:
+
+Rectangle (with length and breadth) → method to calculate area
+
+Circle (with radius) → method to calculate area
+
+Create a Book class with title and author. Then make an EBook class that adds file_size (in MB). Show how you would use super() to reuse the parent constructor.
+
+🔹 Advanced Level
+
+Build a Employee class with name and salary. Create two subclasses:
+
+Manager (extra attribute: department)
+
+Developer (extra attribute: programming_language)
+Write a method get_details() that prints full details differently for Manager and Developer.
+
+Create a base class Appliance with attributes brand and power. Create two subclasses:
+
+WashingMachine (extra attribute: capacity)
+
+Refrigerator (extra attribute: volume)
+Demonstrate inheritance and calling the parent constructor with super().

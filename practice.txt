@@ -1,0 +1,175 @@
+Part A – Strings
+
+Reverse the string "python".
+
+Count how many times "is" appears in "this is a test, this is only a test".
+
+Check if "madam" is a palindrome.
+
+Convert "hello world" into "Hello World" (title case).
+
+Find all vowels in "Python is amazing".
+
+🔹 Part B – Lists
+
+Create a list [1, 2, 3, 4, 5] and append 6 to it.
+
+Insert 100 at index 2 in [10, 20, 30, 40].
+
+Remove the element 30 from [10, 20, 30, 40].
+
+Find the largest number in [10, 25, 3, 50, 7].
+
+Convert the list [1, 2, 2, 3, 4, 4, 5] into a set to remove duplicates.
+
+🔹 Part C – Sets
+
+Check if 20 exists in {10, 20, 30, 40}.
+
+Add multiple elements [50, 60, 70] to {10, 20, 30}.
+
+Find the union, intersection, and difference of {1, 2, 3} and {2, 3, 4}.
+
+Check if {1, 2} is a subset of {1, 2, 3, 4}.
+
+Given cricket = {"A","B","C"} and football = {"B","C","D"}, find players who play both sports.
+
+🔹 Part D – Dictionaries
+
+Create a dictionary for student marks: {"math": 90, "english": 85, "science": 92} and print all keys.
+
+Get the value of "history" safely from the dictionary without error (use .get()).
+
+Update "english" marks to 95.
+
+Add a new key "computer": 88 to the dictionary.
+
+Merge two dictionaries: {"a":1,"b":2} and {"c":3,"d":4}.
+
+🔹 Part E – Loops
+
+Print numbers from 1 to 10 using a for loop.
+
+Print only even numbers from 1 to 20.
+
+Print the multiplication table of 5 using a loop.
+
+Find the sum of all elements in [1, 2, 3, 4, 5] using a loop.
+
+Use a loop to find the factorial of 5.
+
+🔹 Part F – Functions
+
+Write a function to return the square of a number.
+
+Write a function that takes a list and returns the maximum element.
+
+Write a function to check if a number is prime.
+
+Write a function that counts how many vowels are in a string.
+
+Write a function that takes a list and returns a new list with only even numbers.
+
+🔹 Part G – Bonus Challenges
+
+Write a program to check if two strings are anagrams ("listen" and "silent").
+
+Write a program to count word frequency in "this is a test this is only a test".
+
+Write a program to find duplicate elements in [1, 2, 3, 2, 4, 1, 5].
+
+Write a program to check if two lists [1,2,3] and [3,2,1] represent the same set.
+
+Write a program that prints Fibonacci numbers up to 50.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Basics
+
+Take user input for a name and print: Hello, <name>.
+
+Swap two numbers without using a third variable.
+
+Check if a number is even or odd.
+
+Print numbers from 1 to 10 using a loop.
+
+🔹 Strings
+
+Reverse the string "hello".
+
+Count how many vowels are in "Python Programming".
+
+Check if "racecar" is a palindrome.
+
+Convert "welcome to python" into "Welcome To Python".
+
+🔹 Lists
+
+Find the maximum and minimum in [10, 25, 3, 50, 7].
+
+Remove duplicates from [1, 2, 2, 3, 4, 4, 5].
+
+Sort the list [9, 1, 8, 3, 2] in ascending order.
+
+Print only even numbers from [1, 2, 3, 4, 5, 6, 7, 8, 9].
+
+🔹 Sets
+
+Check if 20 exists in {10, 20, 30, 40}.
+
+Add multiple elements [50, 60, 70] to {10, 20, 30}.
+
+Find the union, intersection, and difference of {1, 2, 3} and {2, 3, 4}.
+
+Check if {1, 2} and {3, 4} are disjoint sets.
+
+🔹 Dictionaries
+
+Create a dictionary {"math": 90, "english": 85, "science": 92} and print all keys.
+
+Update "english" marks to 95.
+
+Add a new subject "computer": 88.
+
+Merge {"a":1,"b":2} and {"c":3,"d":4}.
+
+🔹 Loops & Logic
+
+Find the sum of numbers from 1 to 50 using a loop.
+
+Print the multiplication table of 7.
+
+Print Fibonacci series up to 100.
+
+Find the factorial of 6 using a loop.
+
+🔹 Functions
+
+Write a function to check if a number is prime.
+
+Write a function that takes a list and returns only even numbers.
+
+Write a function that returns the square of each number in a list.
+
+Write a function to count the number of words in "this is a test this is only a test".
+
+🔹 Intermediate Challenge
+
+Check if two strings "listen" and "silent" are anagrams.
+
+Find duplicates in [1, 2, 3, 2, 4, 1, 5] using sets.
